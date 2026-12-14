@@ -20,7 +20,7 @@ BOT_TOKEN = os.environ["BOT_TOKEN"]
 STRING_SESSION = os.environ["STRING_SESSION"]
 
 # This is the ONLY outgoing message. It is sent by the STRING_SESSION account.
-INTRO_MESSAGE = "KITNE RUPEES KA LOSS HUA TUMHARA RECOVER KRNA CHAHTE HO?"
+INTRO_MESSAGE = "KITNE RUPEES KA LOSS HUA TUMHARA RECOVER KRNA CHAHTE HO???"
 
 logging.basicConfig(
     format="%(asctime)s | %(name)s | %(levelname)s | %(message)s",
